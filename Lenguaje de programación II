@@ -1,0 +1,46 @@
+using System;
+using System.Windows.Forms;
+
+namespace Coppel_DB
+{
+    public partial class Form1 : Form
+    {
+        public Form1()
+        {
+            InitializeComponent();
+        }
+
+        private void Form1_Load(object sender, EventArgs e)
+        {
+            // TODO: esta línea de código carga datos en la tabla 'coppelDBDataSet.DIRECTIVO' Puede moverla o quitarla según sea necesario.
+            this.dIRECTIVOTableAdapter.Fill(this.coppelDBDataSet.DIRECTIVO);
+            // TODO: esta línea de código carga datos en la tabla 'coppelDBDataSet.PUESTO' Puede moverla o quitarla según sea necesario.
+            this.pUESTOTableAdapter.Fill(this.coppelDBDataSet.PUESTO);
+            // TODO: esta línea de código carga datos en la tabla 'coppelDBDataSet.CENTRO_TRABAJO' Puede moverla o quitarla según sea necesario.
+            this.cENTRO_TRABAJOTableAdapter.Fill(this.coppelDBDataSet.CENTRO_TRABAJO);
+            // TODO: esta línea de código carga datos en la tabla 'coppelDBDataSet.EMPLEADO_ORIGINAL' Puede moverla o quitarla según sea necesario.
+            this.eMPLEADO_ORIGINALTableAdapter.Fill(this.coppelDBDataSet.EMPLEADO_ORIGINAL);
+            // TODO: esta línea de código carga datos en la tabla 'coppelDBDataSet.EMPLEADO' Puede moverla o quitarla según sea necesario.
+            this.eMPLEADOTableAdapter.Fill(this.coppelDBDataSet.EMPLEADO);
+
+        }
+
+        private void dataGridView1_CellContentClick(object sender, DataGridViewCellEventArgs e)
+        {
+        }
+
+        private void tabPage5_Click(object sender, EventArgs e)
+        {
+                    }
+
+        private void dIRECTIVODataGridView_CellContentClick(object sender, DataGridViewCellEventArgs e)
+        {
+
+        }
+
+        private void eMPLEADO_ORIGINALDataGridView_CellContentClick(object sender, DataGridViewCellEventArgs e)
+        {
+
+        }
+    }
+}
